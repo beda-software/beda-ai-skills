@@ -12,6 +12,9 @@ Central index for AI-assisted development in the Beda FHIR EMR ecosystem. Use th
 
 Each skill is a self-contained folder: `SKILL.md` (entry point, loaded by the agent) plus `REFERENCE.md` (full guide).
 
+**Editing skills:** they are abstract and not tied to any one project. Never add a rule that comes from one project's
+app, components, resources or data; it belongs in that project's own `AGENTS.md` / `CLAUDE.md`.
+
 ---
 
 ## How to use the skills (start here)
