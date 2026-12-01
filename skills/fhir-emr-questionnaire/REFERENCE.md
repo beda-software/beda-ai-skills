@@ -195,6 +195,9 @@ belongs:
 ```
 
 - A flag shared by items in several places goes in their closest common parent.
+- A flag never sits directly inside a `wizard` group: the patient app's wizard renders only its group children, so
+  the flag is never calculated. Put it before the wizard, in the wizard's parent. Before, not after: on submit,
+  answers gated by a flag that comes later in the form are dropped.
 
 ## 7) Summation patterns in repeating group-table
 

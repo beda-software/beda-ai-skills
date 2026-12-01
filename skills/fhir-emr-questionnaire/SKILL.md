@@ -59,7 +59,9 @@ Don't use `enableWhenExpression`. Put the condition, or the value it depends on,
 the item with a plain `enableWhen` — the shape
 [sdc-qrf#48](https://github.com/beda-software/sdc-qrf/pull/48) proposes rewriting `enableWhenExpression` into. A
 calculated item that exists only for that `enableWhen` goes right before the gated item, as its sibling; it moves up
-to the closest common parent only when items in several places share it.
+to the closest common parent only when items in several places share it. Never put it directly inside a `wizard`
+group: the patient app's wizard renders only its group children, so the flag is never calculated. Put it before the
+wizard instead.
 Worked example:
 [REFERENCE.md § Visibility](REFERENCE.md#visibility-hidden-calculated-item--enablewhen).
 
